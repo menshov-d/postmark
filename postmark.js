@@ -1,4 +1,3 @@
-//Вычисление слагаемых полинома вида P(x)=y+x^1+x^2+...+x^n
 function squared(initialNumber, variable) {
     let squaredNumber = 1;
     let result = 0;
