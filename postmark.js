@@ -37,7 +37,7 @@ module.exports.parseSum = function(initialNumber, variable) {
             }
             return finalDigitSet;
         } else {
-            throw new Error('initialNumber and variable must be a positive integers');
+            throw new Error('начальное число и переменная должны быть целыми положительными числами');
         }
     } catch(error) {
         return error.message;
